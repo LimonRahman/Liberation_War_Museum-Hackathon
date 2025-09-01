@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stories & Memories - Liberation War Museum</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="large-logo.png" alt="Liberation War Museum" class="logo-img">
+                <span class="logo-text">Liberation War Museum</span>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="timeline.html" class="nav-link">Timeline</a>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+                <a href="heroes.html" class="nav-link">Heroes</a>
+                <a href="map.html" class="nav-link">Map</a>
+                <a href="quiz.html" class="nav-link">Quiz</a>
+                <a href="stories.html" class="nav-link active">Stories</a>
+                <a href="education.html" class="nav-link">Education</a>
+                <a href="events.html" class="nav-link">Events</a>
+                <a href="about.html" class="nav-link">About</a>
+            </div>
+            <div class="nav-controls">
+                <button class="theme-toggle" id="theme-toggle"><i class="fas fa-moon"></i></button>
+                <button class="language-toggle" id="language-toggle"><span>EN</span></button>
+                <button class="search-toggle" id="search-toggle"><i class="fas fa-search"></i></button>
+                <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+        <div class="search-bar" id="search-bar">
+            <div class="search-container">
+                <input type="text" placeholder="Search stories..." id="search-input">
+                <button class="search-btn"><i class="fas fa-search"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container" style="padding-top: 120px; padding-bottom: 60px;">
+        <h1 class="section-title">Stories & Memories</h1>
+        <div class="featured-card" style="padding:20px;margin-bottom:20px;">
+            <h3 style="color:var(--text-primary);">Submit Your Story</h3>
+            <form id="story-form" style="display:grid;gap:12px;margin-top:12px;">
+                <input id="story-name" placeholder="Your Name" style="padding:12px;border:1px solid var(--border-color);border-radius:8px;background:var(--background-secondary);">
+                <input id="story-title" placeholder="Story Title" style="padding:12px;border:1px solid var(--border-color);border-radius:8px;background:var(--background-secondary);">
+                <textarea id="story-text" rows="5" placeholder="Write your story..." style="padding:12px;border:1px solid var(--border-color);border-radius:8px;background:var(--background-secondary);"></textarea>
+                <div style="display:flex;gap:12px;justify-content:flex-end;">
+                    <button type="reset" class="btn btn-outline">Clear</button>
+                    <button type="submit" class="btn btn-primary">Submit</button>
+                </div>
+            </form>
+            <p style="margin-top:8px;">Submitted stories appear below after approval.</p>
+        </div>
+
+        <div class="featured-card" style="padding:20px;">
+            <h3 style="color:var(--text-primary);">Community Stories</h3>
+            <div id="stories-list" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:12px;"></div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2024 Liberation War Museum. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/stories.js"></script>
+</body>
+</html>
+

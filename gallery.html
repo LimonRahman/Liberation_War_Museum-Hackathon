@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virtual Gallery - Liberation War Museum</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/gallery.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="light-mode">
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="large-logo.png" alt="Liberation War Museum" class="logo-img">
+                <span class="logo-text">Liberation War Museum</span>
+            </div>
+            
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="timeline.html" class="nav-link">Timeline</a>
+                <a href="gallery.html" class="nav-link active">Gallery</a>
+                <a href="heroes.html" class="nav-link">Heroes</a>
+                <a href="map.html" class="nav-link">Map</a>
+                <a href="quiz.html" class="nav-link">Quiz</a>
+                <a href="stories.html" class="nav-link">Stories</a>
+                <a href="education.html" class="nav-link">Education</a>
+                <a href="events.html" class="nav-link">Events</a>
+                <a href="about.html" class="nav-link">About</a>
+            </div>
+            
+            <div class="nav-controls">
+                <button class="theme-toggle" id="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="language-toggle" id="language-toggle">
+                    <span>EN</span>
+                </button>
+                <button class="search-toggle" id="search-toggle">
+                    <i class="fas fa-search"></i>
+                </button>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Search Bar -->
+        <div class="search-bar" id="search-bar">
+            <div class="search-container">
+                <input type="text" placeholder="Search gallery exhibits..." id="search-input">
+                <button class="search-btn">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Virtual Gallery</h1>
+            <p class="page-subtitle">Explore artifacts, documents, and photographs from the Liberation War</p>
+        </div>
+    </section>
+
+    <!-- Gallery Filters -->
+    <section class="gallery-filters">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Exhibits</button>
+                <button class="filter-btn" data-filter="weapons">Weapons</button>
+                <button class="filter-btn" data-filter="documents">Documents</button>
+                <button class="filter-btn" data-filter="photos">Photographs</button>
+                <button class="filter-btn" data-filter="personal">Personal Items</button>
+                <button class="filter-btn" data-filter="artifacts">Artifacts</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="gallery-section">
+        <div class="container">
+            <div class="gallery-grid" id="gallery-grid">
+                <!-- Weapons Category -->
+                <div class="gallery-item" data-category="weapons" data-aos="fade-up">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="images/weapons/rifle-1971.jpg" alt="Liberation War Rifle">
+                            <div class="card-overlay">
+                                <button class="zoom-btn" onclick="openLightbox('rifle-1971')">
+                                    <i class="fas fa-search-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Liberation War Rifle</h3>
+                            <p class="exhibit-date">1971</p>
+                            <p class="exhibit-description">Standard issue rifle used by freedom fighters during the liberation war.</p>
+                            <div class="exhibit-tags">
+                                <span class="tag">Weapon</span>
+                                <span class="tag">Military</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="weapons" data-aos="fade-up" data-aos-delay="100">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="images/weapons/grenade.jpg" alt="Hand Grenade">
+                            <div class="card-overlay">
+                                <button class="zoom-btn" onclick="openLightbox('grenade')">
+                                    <i class="fas fa-search-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Hand Grenade</h3>
+                            <p class="exhibit-date">1971</p>
+                            <p class="exhibit-description">Explosive device used in guerrilla warfare operations.</p>
+                            <div class="exhibit-tags">
+                                <span class="tag">Weapon</span>
+                                <span class="tag">Explosive</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Documents Category -->
+                <div class="gallery-item" data-category="documents" data-aos="fade-up" data-aos-delay="200">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="images/documents/independence-declaration.jpg" alt="Declaration of Independence">
+                            <div class="card-overlay">
+                                <button class="zoom-btn" onclick="openLightbox('independence-declaration')">
+                                    <i class="fas fa-search-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Declaration of Independence</h3>
+                            <p class="exhibit-date">March 26, 1971</p>
+                            <p class="exhibit-description">Original document declaring Bangladesh's independence from Pakistan.</p>
+                            <div class="exhibit-tags">
+                                <span class="tag">Document</span>
+                                <span class="tag">Historical</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="documents" data-aos="fade-up" data-aos-delay="300">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="images/documents/march7-speech.jpg" alt="March 7 Speech Document">
+                            <div class="card-overlay">
+                                <button class="zoom-btn" onclick="openLightbox('march7-speech')">
+                                    <i class="fas fa-search-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>March 7 Speech Transcript</h3>
+                            <p class="exhibit-date">March 7, 1971</p>
+                            <p class="exhibit-description">Original transcript of Sheikh Mujibur Rahman's historic speech.</p>
+                            <div class="exhibit-tags">
+                                <span class="tag">Document</span>
+                                <span class="tag">Speech</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Photographs Category -->
+                <div class="gallery-item" data-category="photos" data-aos="fade-up" data-aos-delay="400">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="images/photos/freedom-fighters.jpg" alt="Freedom Fighters">
+                            <div class="card-overlay">
+                                <button class="zoom-btn" onclick="openLightbox('freedom-fighters')">
+                                    <i class="fas fa-search-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Freedom Fighters in Action</h3>
+                            <p class="exhibit-date">1971</p>
+                            <p class="exhibit-description">Photograph of Mukti Bahini fighters during the liberation war.</p>
+                            <div class="exhibit-tags">
+                                <span class="tag">Photograph</span>
+                                <span class="tag">Military</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="photos" data-aos="fade-up" data-aos-delay="500">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="images/photos/refugee-camp.jpg" alt="Refugee Camp">
+                            <div class="card-overlay">
+                                <button class="zoom-btn" onclick="openLightbox('refugee-camp')">
+                                    <i class="fas fa-search-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Refugee Camp in India</h3>
+                            <p class="exhibit-date">1971</p>
+                            <p class="exhibit-description">Bangladeshi refugees seeking shelter in neighboring India.</p>
+                            <div class="exhibit-tags">
+                                <span class="tag">Photograph</span>
+                                <span class="tag">Humanitarian</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Personal Items Category -->
+                <div class="gallery-item" data-category="personal" data-aos="fade-up" data-aos-delay="600">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="images/personal/mujib-diary.jpg" alt="Sheikh Mujib's Diary">
+                            <div class="card-overlay">
+                                <button class="zoom-btn" onclick="openLightbox('mujib-diary')">
+                                    <i class="fas fa-search-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Sheikh Mujib's Personal Diary</h3>
+                            <p class="exhibit-date">1971</p>
+                            <p class="exhibit-description">Personal diary entries from Sheikh Mujibur Rahman during the war.</p>
+                            <div class="exhibit-tags">
+                                <span class="tag">Personal</span>
+                                <span class="tag">Historical</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="personal" data-aos="fade-up" data-aos-delay="700">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="images/personal/freedom-fighter-uniform.jpg" alt="Freedom Fighter Uniform">
+                            <div class="card-overlay">
+                                <button class="zoom-btn" onclick="openLightbox('freedom-fighter-uniform')">
+                                    <i class="fas fa-search-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Freedom Fighter Uniform</h3>
+                            <p class="exhibit-date">1971</p>
+                            <p class="exhibit-description">Original uniform worn by Mukti Bahini fighters during the war.</p>
+                            <div class="exhibit-tags">
+                                <span class="tag">Personal</span>
+                                <span class="tag">Military</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Artifacts Category -->
+                <div class="gallery-item" data-category="artifacts" data-aos="fade-up" data-aos-delay="800">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="images/artifacts/radio-transmitter.jpg" alt="Radio Transmitter">
+                            <div class="card-overlay">
+                                <button class="zoom-btn" onclick="openLightbox('radio-transmitter')">
+                                    <i class="fas fa-search-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Radio Transmitter</h3>
+                            <p class="exhibit-date">1971</p>
+                            <p class="exhibit-description">Communication equipment used by freedom fighters for coordination.</p>
+                            <div class="exhibit-tags">
+                                <span class="tag">Artifact</span>
+                                <span class="tag">Communication</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="artifacts" data-aos="fade-up" data-aos-delay="900">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="images/artifacts/medical-kit.jpg" alt="Medical Kit">
+                            <div class="card-overlay">
+                                <button class="zoom-btn" onclick="openLightbox('medical-kit')">
+                                    <i class="fas fa-search-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Medical Kit</h3>
+                            <p class="exhibit-date">1971</p>
+                            <p class="exhibit-description">Medical supplies used to treat wounded freedom fighters.</p>
+                            <div class="exhibit-tags">
+                                <span class="tag">Artifact</span>
+                                <span class="tag">Medical</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Stats -->
+    <section class="gallery-stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card" data-aos="zoom-in">
+                    <div class="stat-icon">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>500+</h3>
+                        <p>Photographs</p>
+                    </div>
+                </div>
+                
+                <div class="stat-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="stat-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>200+</h3>
+                        <p>Documents</p>
+                    </div>
+                </div>
+                
+                <div class="stat-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="stat-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>150+</h3>
+                        <p>Weapons</p>
+                    </div>
+                </div>
+                
+                <div class="stat-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="stat-icon">
+                        <i class="fas fa-box-open"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>300+</h3>
+                        <p>Artifacts</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <button class="lightbox-close" onclick="closeLightbox()">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="lightbox-image">
+                <img id="lightbox-img" src="" alt="">
+            </div>
+            <div class="lightbox-info">
+                <h3 id="lightbox-title"></h3>
+                <p id="lightbox-description"></p>
+                <div class="lightbox-meta">
+                    <span id="lightbox-date"></span>
+                    <span id="lightbox-category"></span>
+                </div>
+            </div>
+            <div class="lightbox-navigation">
+                <button class="nav-btn prev" onclick="previousImage()">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="nav-btn next" onclick="nextImage()">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Liberation War Museum</h3>
+                    <p>Preserving the history and memory of the Bangladesh Liberation War of 1971.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="timeline.html">Timeline</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="heroes.html">Heroes</a></li>
+                        <li><a href="map.html">Interactive Map</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="education.html">Education Zone</a></li>
+                        <li><a href="quiz.html">Quiz & Games</a></li>
+                        <li><a href="stories.html">Stories</a></li>
+                        <li><a href="events.html">Events</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Dhaka, Bangladesh</p>
+                    <p><i class="fas fa-phone"></i> +880 1234-567890</p>
+                    <p><i class="fas fa-envelope"></i> info@liberationwarmuseum.bd</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Liberation War Museum. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/gallery.js"></script>
+</body>
+</html>
+

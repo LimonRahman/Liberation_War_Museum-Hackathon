@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About & Feedback - Liberation War Museum</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="large-logo.png" alt="Liberation War Museum" class="logo-img">
+                <span class="logo-text">Liberation War Museum</span>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="timeline.html" class="nav-link">Timeline</a>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+                <a href="heroes.html" class="nav-link">Heroes</a>
+                <a href="map.html" class="nav-link">Map</a>
+                <a href="quiz.html" class="nav-link">Quiz</a>
+                <a href="stories.html" class="nav-link">Stories</a>
+                <a href="education.html" class="nav-link">Education</a>
+                <a href="events.html" class="nav-link">Events</a>
+                <a href="about.html" class="nav-link active">About</a>
+            </div>
+            <div class="nav-controls">
+                <button class="theme-toggle" id="theme-toggle"><i class="fas fa-moon"></i></button>
+                <button class="language-toggle" id="language-toggle"><span>EN</span></button>
+                <button class="search-toggle" id="search-toggle"><i class="fas fa-search"></i></button>
+                <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+        <div class="search-bar" id="search-bar">
+            <div class="search-container">
+                <input type="text" placeholder="Search..." id="search-input">
+                <button class="search-btn"><i class="fas fa-search"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container" style="padding-top: 120px; padding-bottom: 60px;">
+        <h1 class="section-title">About the Museum</h1>
+        <div class="featured-card" style="padding:20px;margin-bottom:20px;">
+            <p>The Liberation War Museum is dedicated to preserving the memory of 1971 and educating future generations.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+        <div class="featured-card" style="padding:20px;">
+            <h3 style="color:var(--text-primary)">Feedback</h3>
+            <form id="feedback-form" style="display:grid;gap:12px;margin-top:12px;">
+                <input id="fb-name" placeholder="Your Name" style="padding:12px;border:1px solid var(--border-color);border-radius:8px;background:var(--background-secondary);">
+                <input id="fb-email" placeholder="Email" type="email" style="padding:12px;border:1px solid var(--border-color);border-radius:8px;background:var(--background-secondary);">
+                <textarea id="fb-message" rows="4" placeholder="Your feedback..." style="padding:12px;border:1px solid var(--border-color);border-radius:8px;background:var(--background-secondary);"></textarea>
+                <div style="display:flex;gap:12px;justify-content:flex-end;">
+                    <button type="reset" class="btn btn-outline">Clear</button>
+                    <button type="submit" class="btn btn-primary">Send</button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2024 Liberation War Museum. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/about.js"></script>
+</body>
+</html>
+

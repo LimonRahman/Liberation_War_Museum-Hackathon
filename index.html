@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liberation War Museum - Remembering 1971</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="light-mode">
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="large-logo.png" alt="Liberation War Museum" class="logo-img">
+                <span class="logo-text">Liberation War Museum</span>
+            </div>
+            
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="timeline.html" class="nav-link">Timeline</a>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+                <a href="heroes.html" class="nav-link">Heroes</a>
+                <a href="map.html" class="nav-link">Map</a>
+                <a href="quiz.html" class="nav-link">Quiz</a>
+                <a href="stories.html" class="nav-link">Stories</a>
+                <a href="education.html" class="nav-link">Education</a>
+                <a href="events.html" class="nav-link">Events</a>
+                <a href="about.html" class="nav-link">About</a>
+            </div>
+            
+            <div class="nav-controls">
+                <button class="theme-toggle" id="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="language-toggle" id="language-toggle">
+                    <span>EN</span>
+                </button>
+                <button class="search-toggle" id="search-toggle">
+                    <i class="fas fa-search"></i>
+                </button>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Search Bar -->
+        <div class="search-bar" id="search-bar">
+            <div class="search-container">
+                <input type="text" placeholder="Search exhibits, heroes, events..." id="search-input">
+                <button class="search-btn">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background">
+            <video autoplay muted loop class="hero-video">
+                <source src="videos/hero-bg.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="title-line">Liberation War</span>
+                    <span class="title-line">Museum</span>
+                </h1>
+                <p class="hero-subtitle">Remembering the sacrifice, honoring the heroes, preserving the history of 1971</p>
+                <div class="hero-buttons">
+                    <a href="timeline.html" class="btn btn-primary">Explore Timeline</a>
+                    <a href="gallery.html" class="btn btn-secondary">Virtual Tour</a>
+                </div>
+            </div>
+            
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number">1971</span>
+                    <span class="stat-label">Year of Liberation</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">9</span>
+                    <span class="stat-label">Months of War</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">3M+</span>
+                    <span class="stat-label">Lives Sacrificed</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Featured Sections -->
+    <section class="featured-sections">
+        <div class="container">
+            <h2 class="section-title">Explore Our Museum</h2>
+            
+            <div class="featured-grid">
+                <div class="featured-card" data-aos="fade-up">
+                    <div class="card-image">
+                        <img src="images/timeline-preview.jpg" alt="Timeline">
+                        <div class="card-overlay">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Interactive Timeline</h3>
+                        <p>Journey through the key events of the Liberation War from March 7 to Victory Day</p>
+                        <a href="timeline.html" class="card-link">Explore Timeline <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="featured-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-image">
+                        <img src="images/gallery-preview.jpg" alt="Gallery">
+                        <div class="card-overlay">
+                            <i class="fas fa-images"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Virtual Gallery</h3>
+                        <p>Explore artifacts, documents, and photographs from the Liberation War</p>
+                        <a href="gallery.html" class="card-link">View Gallery <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="featured-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-image">
+                        <img src="images/heroes-preview.jpg" alt="Heroes">
+                        <div class="card-overlay">
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Heroes & Martyrs</h3>
+                        <p>Learn about the brave freedom fighters and martyred intellectuals</p>
+                        <a href="heroes.html" class="card-link">Meet Heroes <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="featured-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card-image">
+                        <img src="images/map-preview.jpg" alt="Interactive Map">
+                        <div class="card-overlay">
+                            <i class="fas fa-map-marked-alt"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Interactive Map</h3>
+                        <p>Discover battlefields, memorials, and historical sites across Bangladesh</p>
+                        <a href="map.html" class="card-link">Explore Map <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Stats -->
+    <section class="quick-stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card" data-aos="zoom-in">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>50,000+</h3>
+                        <p>Annual Visitors</p>
+                    </div>
+                </div>
+                
+                <div class="stat-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="stat-icon">
+                        <i class="fas fa-archive"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>10,000+</h3>
+                        <p>Artifacts</p>
+                    </div>
+                </div>
+                
+                <div class="stat-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="stat-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>500+</h3>
+                        <p>Documents</p>
+                    </div>
+                </div>
+                
+                <div class="stat-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="stat-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>365</h3>
+                        <p>Days Open</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest Events -->
+    <section class="latest-events">
+        <div class="container">
+            <h2 class="section-title">Upcoming Events</h2>
+            <div class="events-grid">
+                <div class="event-card" data-aos="fade-right">
+                    <div class="event-date">
+                        <span class="day">16</span>
+                        <span class="month">Dec</span>
+                    </div>
+                    <div class="event-content">
+                        <h3>Victory Day Celebration</h3>
+                        <p>Special exhibition and cultural program marking Victory Day</p>
+                        <a href="events.html" class="event-link">Learn More</a>
+                    </div>
+                </div>
+                
+                <div class="event-card" data-aos="fade-left">
+                    <div class="event-date">
+                        <span class="day">25</span>
+                        <span class="month">Mar</span>
+                    </div>
+                    <div class="event-content">
+                        <h3>Independence Day Seminar</h3>
+                        <p>Academic discussion on the significance of March 25, 1971</p>
+                        <a href="events.html" class="event-link">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Liberation War Museum</h3>
+                    <p>Preserving the history and memory of the Bangladesh Liberation War of 1971.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="timeline.html">Timeline</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="heroes.html">Heroes</a></li>
+                        <li><a href="map.html">Interactive Map</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="education.html">Education Zone</a></li>
+                        <li><a href="quiz.html">Quiz & Games</a></li>
+                        <li><a href="stories.html">Stories</a></li>
+                        <li><a href="events.html">Events</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Dhaka, Bangladesh</p>
+                    <p><i class="fas fa-phone"></i> +880 1234-567890</p>
+                    <p><i class="fas fa-envelope"></i> info@liberationwarmuseum.bd</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Liberation War Museum. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+</body>
+</html>
+

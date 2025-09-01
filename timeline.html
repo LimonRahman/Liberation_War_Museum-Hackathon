@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timeline - Liberation War Museum</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/timeline.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="light-mode">
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="large-logo.png" alt="Liberation War Museum" class="logo-img">
+                <span class="logo-text">Liberation War Museum</span>
+            </div>
+            
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="timeline.html" class="nav-link active">Timeline</a>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+                <a href="heroes.html" class="nav-link">Heroes</a>
+                <a href="map.html" class="nav-link">Map</a>
+                <a href="quiz.html" class="nav-link">Quiz</a>
+                <a href="stories.html" class="nav-link">Stories</a>
+                <a href="education.html" class="nav-link">Education</a>
+                <a href="events.html" class="nav-link">Events</a>
+                <a href="about.html" class="nav-link">About</a>
+            </div>
+            
+            <div class="nav-controls">
+                <button class="theme-toggle" id="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="language-toggle" id="language-toggle">
+                    <span>EN</span>
+                </button>
+                <button class="search-toggle" id="search-toggle">
+                    <i class="fas fa-search"></i>
+                </button>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Search Bar -->
+        <div class="search-bar" id="search-bar">
+            <div class="search-container">
+                <input type="text" placeholder="Search timeline events..." id="search-input">
+                <button class="search-btn">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Timeline of Liberation War</h1>
+            <p class="page-subtitle">Journey through the key events that shaped the birth of Bangladesh</p>
+        </div>
+    </section>
+
+    <!-- Timeline Navigation -->
+    <section class="timeline-nav">
+        <div class="container">
+            <div class="timeline-filters">
+                <button class="filter-btn active" data-filter="all">All Events</button>
+                <button class="filter-btn" data-filter="political">Political</button>
+                <button class="filter-btn" data-filter="military">Military</button>
+                <button class="filter-btn" data-filter="cultural">Cultural</button>
+                <button class="filter-btn" data-filter="victory">Victory</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Timeline -->
+    <section class="timeline-section">
+        <div class="container">
+            <div class="timeline-container">
+                <div class="timeline-line"></div>
+                
+                <!-- March 7, 1971 -->
+                <div class="timeline-item" data-category="political" data-aos="fade-right">
+                    <div class="timeline-marker">
+                        <div class="marker-dot"></div>
+                        <div class="marker-date">March 7, 1971</div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="event-card">
+                            <div class="event-image">
+                                <img src="images/march7-speech.jpg" alt="March 7 Speech">
+                                <div class="event-overlay">
+                                    <i class="fas fa-play"></i>
+                                </div>
+                            </div>
+                            <div class="event-details">
+                                <h3>Historic Speech at Racecourse Ground</h3>
+                                <p class="event-location"><i class="fas fa-map-marker-alt"></i> Racecourse Ground, Dhaka</p>
+                                <p class="event-description">
+                                    Sheikh Mujibur Rahman delivered his historic speech to a crowd of over 2 million people, 
+                                    calling for civil disobedience and preparing the nation for independence.
+                                </p>
+                                <div class="event-quote">
+                                    <blockquote>
+                                        "The struggle this time is for our freedom. The struggle this time is for our independence."
+                                    </blockquote>
+                                </div>
+                                <div class="event-actions">
+                                    <button class="btn btn-primary" onclick="playAudio('march7-speech')">
+                                        <i class="fas fa-volume-up"></i> Listen to Speech
+                                    </button>
+                                    <button class="btn btn-outline" onclick="showEventDetails('march7')">
+                                        <i class="fas fa-info-circle"></i> Learn More
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- March 25, 1971 -->
+                <div class="timeline-item" data-category="military" data-aos="fade-left">
+                    <div class="timeline-marker">
+                        <div class="marker-dot"></div>
+                        <div class="marker-date">March 25, 1971</div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="event-card">
+                            <div class="event-image">
+                                <img src="images/operation-searchlight.jpg" alt="Operation Searchlight">
+                                <div class="event-overlay">
+                                    <i class="fas fa-exclamation-triangle"></i>
+                                </div>
+                            </div>
+                            <div class="event-details">
+                                <h3>Operation Searchlight Begins</h3>
+                                <p class="event-location"><i class="fas fa-map-marker-alt"></i> Dhaka University & Across East Pakistan</p>
+                                <p class="event-description">
+                                    The Pakistani military launched a brutal crackdown on unarmed civilians, 
+                                    targeting students, intellectuals, and political leaders.
+                                </p>
+                                <div class="event-stats">
+                                    <div class="stat">
+                                        <span class="stat-number">3,000+</span>
+                                        <span class="stat-label">Lives Lost in Dhaka</span>
+                                    </div>
+                                    <div class="stat">
+                                        <span class="stat-number">10,000+</span>
+                                        <span class="stat-label">Arrested</span>
+                                    </div>
+                                </div>
+                                <div class="event-actions">
+                                    <button class="btn btn-primary" onclick="showEventDetails('searchlight')">
+                                        <i class="fas fa-eye"></i> View Details
+                                    </button>
+                                    <button class="btn btn-outline" onclick="showMap('dhaka-massacre')">
+                                        <i class="fas fa-map"></i> See Locations
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- March 26, 1971 -->
+                <div class="timeline-item" data-category="political" data-aos="fade-right">
+                    <div class="timeline-marker">
+                        <div class="marker-dot"></div>
+                        <div class="marker-date">March 26, 1971</div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="event-card">
+                            <div class="event-image">
+                                <img src="images/independence-declaration.jpg" alt="Independence Declaration">
+                                <div class="event-overlay">
+                                    <i class="fas fa-flag"></i>
+                                </div>
+                            </div>
+                            <div class="event-details">
+                                <h3>Declaration of Independence</h3>
+                                <p class="event-location"><i class="fas fa-map-marker-alt"></i> Chittagong</p>
+                                <p class="event-description">
+                                    Major Ziaur Rahman broadcast the declaration of independence on behalf of 
+                                    Sheikh Mujibur Rahman from Chittagong radio station.
+                                </p>
+                                <div class="event-quote">
+                                    <blockquote>
+                                        "This is Shadhin Bangla Betar Kendra. I, Major Zia, am speaking on behalf of 
+                                        our great national leader, Sheikh Mujibur Rahman."
+                                    </blockquote>
+                                </div>
+                                <div class="event-actions">
+                                    <button class="btn btn-primary" onclick="playAudio('independence-declaration')">
+                                        <i class="fas fa-volume-up"></i> Listen to Declaration
+                                    </button>
+                                    <button class="btn btn-outline" onclick="showEventDetails('independence')">
+                                        <i class="fas fa-info-circle"></i> Learn More
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- April 17, 1971 -->
+                <div class="timeline-item" data-category="political" data-aos="fade-left">
+                    <div class="timeline-marker">
+                        <div class="marker-dot"></div>
+                        <div class="marker-date">April 17, 1971</div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="event-card">
+                            <div class="event-image">
+                                <img src="images/meherpur-government.jpg" alt="Meherpur Government">
+                                <div class="event-overlay">
+                                    <i class="fas fa-building"></i>
+                                </div>
+                            </div>
+                            <div class="event-details">
+                                <h3>Formation of Provisional Government</h3>
+                                <p class="event-location"><i class="fas fa-map-marker-alt"></i> Meherpur, Kushtia</p>
+                                <p class="event-description">
+                                    The first government of independent Bangladesh was formed with 
+                                    Tajuddin Ahmad as Prime Minister and Syed Nazrul Islam as Acting President.
+                                </p>
+                                <div class="event-leaders">
+                                    <div class="leader">
+                                        <img src="images/tajuddin-ahmad.jpg" alt="Tajuddin Ahmad">
+                                        <span>Tajuddin Ahmad</span>
+                                        <small>Prime Minister</small>
+                                    </div>
+                                    <div class="leader">
+                                        <img src="images/syed-nazrul-islam.jpg" alt="Syed Nazrul Islam">
+                                        <span>Syed Nazrul Islam</span>
+                                        <small>Acting President</small>
+                                    </div>
+                                </div>
+                                <div class="event-actions">
+                                    <button class="btn btn-primary" onclick="showEventDetails('provisional-government')">
+                                        <i class="fas fa-info-circle"></i> Learn More
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- December 3, 1971 -->
+                <div class="timeline-item" data-category="military" data-aos="fade-right">
+                    <div class="timeline-marker">
+                        <div class="marker-dot"></div>
+                        <div class="marker-date">December 3, 1971</div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="event-card">
+                            <div class="event-image">
+                                <img src="images/indian-intervention.jpg" alt="Indian Intervention">
+                                <div class="event-overlay">
+                                    <i class="fas fa-handshake"></i>
+                                </div>
+                            </div>
+                            <div class="event-details">
+                                <h3>India Officially Enters the War</h3>
+                                <p class="event-location"><i class="fas fa-map-marker-alt"></i> Eastern Front</p>
+                                <p class="event-description">
+                                    India officially intervened in the war, providing military support to 
+                                    the Mukti Bahini and launching operations against Pakistan.
+                                </p>
+                                <div class="event-stats">
+                                    <div class="stat">
+                                        <span class="stat-number">93,000</span>
+                                        <span class="stat-label">Pakistani Soldiers</span>
+                                    </div>
+                                    <div class="stat">
+                                        <span class="stat-number">13</span>
+                                        <span class="stat-label">Days of War</span>
+                                    </div>
+                                </div>
+                                <div class="event-actions">
+                                    <button class="btn btn-primary" onclick="showEventDetails('indian-intervention')">
+                                        <i class="fas fa-info-circle"></i> Learn More
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- December 16, 1971 -->
+                <div class="timeline-item" data-category="victory" data-aos="fade-left">
+                    <div class="timeline-marker">
+                        <div class="marker-dot victory"></div>
+                        <div class="marker-date">December 16, 1971</div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="event-card victory-card">
+                            <div class="event-image">
+                                <img src="images/victory-day.jpg" alt="Victory Day">
+                                <div class="event-overlay">
+                                    <i class="fas fa-trophy"></i>
+                                </div>
+                            </div>
+                            <div class="event-details">
+                                <h3>Victory Day - Bangladesh is Born</h3>
+                                <p class="event-location"><i class="fas fa-map-marker-alt"></i> Dhaka</p>
+                                <p class="event-description">
+                                    Pakistan surrendered to the joint forces of Bangladesh and India, 
+                                    marking the birth of independent Bangladesh.
+                                </p>
+                                <div class="victory-stats">
+                                    <div class="victory-stat">
+                                        <span class="stat-number">93,000</span>
+                                        <span class="stat-label">Surrendered</span>
+                                    </div>
+                                    <div class="victory-stat">
+                                        <span class="stat-number">3M+</span>
+                                        <span class="stat-label">Lives Sacrificed</span>
+                                    </div>
+                                    <div class="victory-stat">
+                                        <span class="stat-number">9</span>
+                                        <span class="stat-label">Months of War</span>
+                                    </div>
+                                </div>
+                                <div class="event-actions">
+                                    <button class="btn btn-primary" onclick="playVideo('surrender-ceremony')">
+                                        <i class="fas fa-play"></i> Watch Surrender
+                                    </button>
+                                    <button class="btn btn-outline" onclick="showEventDetails('victory')">
+                                        <i class="fas fa-info-circle"></i> Learn More
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline Summary -->
+    <section class="timeline-summary">
+        <div class="container">
+            <div class="summary-grid">
+                <div class="summary-card" data-aos="fade-up">
+                    <div class="summary-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3>Timeline Overview</h3>
+                    <p>From March 7 to December 16, 1971 - the journey from speech to victory</p>
+                    <div class="summary-stats">
+                        <div class="summary-stat">
+                            <span class="stat-number">9</span>
+                            <span class="stat-label">Months</span>
+                        </div>
+                        <div class="summary-stat">
+                            <span class="stat-number">6</span>
+                            <span class="stat-label">Key Events</span>
+                        </div>
+                        <div class="summary-stat">
+                            <span class="stat-number">3M+</span>
+                            <span class="stat-label">Lives Lost</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="summary-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="summary-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Key Figures</h3>
+                    <p>Meet the leaders and heroes who shaped the liberation movement</p>
+                    <div class="key-figures">
+                        <div class="figure">
+                            <img src="images/sheikh-mujib.jpg" alt="Sheikh Mujibur Rahman">
+                            <span>Sheikh Mujibur Rahman</span>
+                        </div>
+                        <div class="figure">
+                            <img src="images/tajuddin-ahmad.jpg" alt="Tajuddin Ahmad">
+                            <span>Tajuddin Ahmad</span>
+                        </div>
+                        <div class="figure">
+                            <img src="images/major-zia.jpg" alt="Major Ziaur Rahman">
+                            <span>Major Ziaur Rahman</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="summary-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="summary-icon">
+                        <i class="fas fa-map-marked-alt"></i>
+                    </div>
+                    <h3>Key Locations</h3>
+                    <p>Important places that witnessed the birth of a nation</p>
+                    <div class="key-locations">
+                        <div class="location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Racecourse Ground, Dhaka</span>
+                        </div>
+                        <div class="location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Dhaka University</span>
+                        </div>
+                        <div class="location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Chittagong Radio Station</span>
+                        </div>
+                        <div class="location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Meherpur, Kushtia</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Liberation War Museum</h3>
+                    <p>Preserving the history and memory of the Bangladesh Liberation War of 1971.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="timeline.html">Timeline</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="heroes.html">Heroes</a></li>
+                        <li><a href="map.html">Interactive Map</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="education.html">Education Zone</a></li>
+                        <li><a href="quiz.html">Quiz & Games</a></li>
+                        <li><a href="stories.html">Stories</a></li>
+                        <li><a href="events.html">Events</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Dhaka, Bangladesh</p>
+                    <p><i class="fas fa-phone"></i> +880 1234-567890</p>
+                    <p><i class="fas fa-envelope"></i> info@liberationwarmuseum.bd</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Liberation War Museum. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/timeline.js"></script>
+</body>
+</html>
+

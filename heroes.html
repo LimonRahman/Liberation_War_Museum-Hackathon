@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heroes & Martyrs - Liberation War Museum</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="large-logo.png" alt="Liberation War Museum" class="logo-img">
+                <span class="logo-text">Liberation War Museum</span>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="timeline.html" class="nav-link">Timeline</a>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+                <a href="heroes.html" class="nav-link active">Heroes</a>
+                <a href="map.html" class="nav-link">Map</a>
+                <a href="quiz.html" class="nav-link">Quiz</a>
+                <a href="stories.html" class="nav-link">Stories</a>
+                <a href="education.html" class="nav-link">Education</a>
+                <a href="events.html" class="nav-link">Events</a>
+                <a href="about.html" class="nav-link">About</a>
+            </div>
+            <div class="nav-controls">
+                <button class="theme-toggle" id="theme-toggle"><i class="fas fa-moon"></i></button>
+                <button class="language-toggle" id="language-toggle"><span>EN</span></button>
+                <button class="search-toggle" id="search-toggle"><i class="fas fa-search"></i></button>
+                <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+        <div class="search-bar" id="search-bar">
+            <div class="search-container">
+                <input type="text" placeholder="Search heroes, events..." id="search-input">
+                <button class="search-btn"><i class="fas fa-search"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container" style="padding-top: 120px; padding-bottom: 60px;">
+        <h1 class="section-title">Heroes & Martyrs</h1>
+        <p>Explore profiles of freedom fighters, leaders, and martyred intellectuals.</p>
+
+        <section id="heroes-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;">
+            <div class="featured-card hero-card" data-hero-id="1">
+                <div class="card-image" style="height:240px;">
+                    <img src="images/hero-placeholder.jpg" alt="Hero Name">
+                </div>
+                <div class="card-content">
+                    <h3>Hero Name</h3>
+                    <p class="hero-role">Freedom Fighter</p>
+                </div>
+            </div>
+            <div class="featured-card hero-card" data-hero-id="2">
+                <div class="card-image" style="height:240px;">
+                    <img src="images/hero-placeholder.jpg" alt="Heroine Name">
+                </div>
+                <div class="card-content">
+                    <h3>Heroine Name</h3>
+                    <p class="hero-role">Martyred Intellectual</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="hero-modal" class="modal" style="position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:var(--overlay-color);z-index:1100;">
+        <div class="modal-content" style="max-width:800px;width:92%;background:var(--background-primary);border-radius:12px;overflow:auto;max-height:85vh;box-shadow:0 20px 60px var(--shadow-color);transform:translateY(20px);opacity:0;transition:all .3s ease;">
+            <div style="display:flex;align-items:center;justify-content:space-between;padding:16px 20px;border-bottom:1px solid var(--border-color);">
+                <h3 id="modal-title" style="margin:0;color:var(--text-primary)">Hero Name</h3>
+                <button id="modal-close" class="btn btn-outline" style="padding:8px 12px;">Close</button>
+            </div>
+            <div style="padding:20px;display:grid;grid-template-columns:200px 1fr;gap:20px;">
+                <img id="modal-photo" src="images/hero-placeholder.jpg" alt="Hero" style="width:200px;height:240px;object-fit:cover;border-radius:8px;">
+                <div>
+                    <p id="modal-bio">Short biography will appear here.</p>
+                    <h4>Story</h4>
+                    <p id="modal-story">Key story of bravery and sacrifice.</p>
+                    <h4>Contribution</h4>
+                    <p id="modal-contribution">Notable contributions during the Liberation War.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2024 Liberation War Museum. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/heroes.js"></script>
+</body>
+</html>
+
